@@ -52,7 +52,7 @@ endpoint — selectable at runtime via a single environment variable.
 
    DATABASE_URL=postgresql://postgres:[password]@[host]:5432/postgres
    API_KEY=your_secret_api_key
-   ALLOWED_ORIGINS=http://localhost:3000,https://core.badai.tech
+   ALLOWED_ORIGINS=http://localhost:3000,https://core.bad.ai.id
    ```
 
    **Using an OpenAI-compatible endpoint:**
@@ -64,7 +64,7 @@ endpoint — selectable at runtime via a single environment variable.
 
    DATABASE_URL=postgresql://postgres:[password]@[host]:5432/postgres
    API_KEY=your_secret_api_key
-   ALLOWED_ORIGINS=http://localhost:3000,https://core.badai.tech
+   ALLOWED_ORIGINS=http://localhost:3000,https://core.bad.ai.id
    ```
 
 ## Configuration reference
