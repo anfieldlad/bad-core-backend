@@ -1,6 +1,6 @@
 # Deployment units
 
-systemd units for the VPS (`157.10.253.102`). Kept in the repo so the deployed
+systemd units for the VPS (`app.dioriza.com`). Kept in the repo so the deployed
 configuration is version-controlled rather than hand-edited on the box.
 
 ## Supabase keepalive
